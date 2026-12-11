@@ -1,0 +1,8 @@
+{
+  "name": "Verdant Paws Veterinary Hospital",
+  "description": "Modern veterinary medicine and compassionate care. Book consultations, diagnostics, surgery, dental, and preventive wellness at Verdant Paws.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
