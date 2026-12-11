@@ -9,6 +9,15 @@ import type {
   WhyChooseBlock,
 } from '../types';
 
+import heroImg from '../assets/images/hero_veterinary_editorial_1795003319709.jpg';
+import consultationSuiteImg from '../assets/images/clinic_consultation_suite_1795003302919.jpg';
+import diagnosticLabImg from '../assets/images/clinic_diagnostic_lab_1795003311319.jpg';
+import drElenaVanceImg from '../assets/images/doctor_elena_vance_1795003375162.jpg';
+import drMarcusChenImg from '../assets/images/doctor_marcus_chen_1795003311757.jpg';
+import drAmaraKhanImg from '../assets/images/doctor_priya_nair_1795003390456.jpg';
+import wellnessSculptureImg from '../assets/images/vet_3d_heart_wellness_1795003307561.jpg';
+import seniorDogConservatoryImg from '../assets/images/journal_senior_dog_care_1795003329779.jpg';
+
 export const CLINIC_INFO = {
   name: 'Verdant Paws',
   fullName: 'Verdant Paws Veterinary Hospital',
@@ -32,14 +41,14 @@ export const CLINIC_INFO = {
 };
 
 export const IMAGES = {
-  hero: '/src/assets/images/hero_veterinary_editorial_1795003319709.jpg',
-  consultationSuite: '/src/assets/images/clinic_consultation_suite_1795003302919.jpg',
-  diagnosticLab: '/src/assets/images/clinic_diagnostic_lab_1795003311319.jpg',
-  drElenaVance: '/src/assets/images/doctor_elena_vance_1795003375162.jpg',
-  drMarcusChen: '/src/assets/images/doctor_marcus_chen_1795003311757.jpg',
-  drAmaraKhan: '/src/assets/images/doctor_priya_nair_1795003390456.jpg',
-  wellnessSculpture: '/src/assets/images/vet_3d_heart_wellness_1795003307561.jpg',
-  seniorDogConservatory: '/src/assets/images/journal_senior_dog_care_1795003329779.jpg',
+  hero: heroImg,
+  consultationSuite: consultationSuiteImg,
+  diagnosticLab: diagnosticLabImg,
+  drElenaVance: drElenaVanceImg,
+  drMarcusChen: drMarcusChenImg,
+  drAmaraKhan: drAmaraKhanImg,
+  wellnessSculpture: wellnessSculptureImg,
+  seniorDogConservatory: seniorDogConservatoryImg,
 };
 
 export const VETERINARY_SERVICES: VeterinaryService[] = [
